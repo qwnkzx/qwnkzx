@@ -2,7 +2,7 @@
 
 Linux • Docker • Ansible • GitLab CI • Nginx • Kubernetes • Helm • ArgoCD
 
-Ищу первую удалённую позицию **Junior / Trainee DevOps Engineer**.
+Ищу первую удалённую позицию **Junior / Trainee DevOps Engineer/ Platform Engineer**.
 
 ### Стек
 
@@ -13,6 +13,7 @@ Linux • Docker • Ansible • GitLab CI • Nginx • Kubernetes • Helm •
 - **Nginx** — reverse proxy, SSL/TLS, upstream
 - **Kubernetes & Helm** — оркестрация контейнеров, манифесты, Helm Charts
 - **ArgoCD** — GitOps, автоматическая синхронизация состояния кластера с Git
+- **Golang** - Goroutins, channels 
 
 ### Главный проект
 
@@ -30,7 +31,7 @@ Linux • Docker • Ansible • GitLab CI • Nginx • Kubernetes • Helm •
 Готов к тестовому заданию и техническому собеседованию.
 
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=linux,git,docker,ansible,kubernetes,nginx,gitlab,bash&perline=8" />
+  <img src="https://skillicons.dev/icons?i=linux,git,docker,ansible,kubernetes,nginx,golang,gitlab,bash&perline=8" />
   <br/>
   <img src="https://img.shields.io/badge/Helm-0F1689?style=for-the-badge&logo=helm&logoColor=white" />
   <img src="https://img.shields.io/badge/ArgoCD-EF7B4D?style=for-the-badge&logo=argo&logoColor=white" />
