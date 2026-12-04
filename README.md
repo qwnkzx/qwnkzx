@@ -1,6 +1,6 @@
 # Dmitry | Junior DevOps Engineer
 
-Linux • Docker • Ansible • GitLab CI • Nginx • Kubernetes • Helm
+Linux • Docker • Ansible • GitLab CI • Nginx • Kubernetes • Helm • ArgoCD
 
 Ищу первую удалённую позицию **Junior / Trainee DevOps Engineer**.
 
@@ -11,13 +11,16 @@ Linux • Docker • Ansible • GitLab CI • Nginx • Kubernetes • Helm
 - **Ansible** — roles, handlers, Jinja2, Vault
 - **CI/CD** — GitLab CI (DAG через needs, cache, artifacts, registry)
 - **Nginx** — reverse proxy, SSL/TLS, upstream
-- **Kubernetes & Helm** — оркестрация контейнеров, манифесты, чарты
+- **Kubernetes & Helm** — оркестрация контейнеров, манифесты, Helm Charts
+- **ArgoCD** — GitOps, автоматическая синхронизация состояния кластера с Git
 
 ### Главный проект
 
-**[budget-k8s](https://github.com/qwnkzx/budget-k8s)**  
-Стек: Kubernetes (StatefulSet, Ingress, Service, Deployment, Secrets), Helm - шаблонизатор манифестов Kubernetes
-Разобрался как работает Helm, через время хочу добавить автоматическое обновление при помощи ArgoCD
+**[budget-k8s](https://github.com/qwnkzx/budget-k8s)**
+
+Стек: Kubernetes (StatefulSet, Ingress, Service, Deployment, Secrets), Helm.
+
+Развернул многокомпонентное приложение и перенёс Kubernetes-манифесты в Helm Chart. Изучаю GitOps и автоматизацию обновления приложения через ArgoCD.
 
 ### Практика
 
@@ -26,8 +29,9 @@ Linux • Docker • Ansible • GitLab CI • Nginx • Kubernetes • Helm
 
 Готов к тестовому заданию и техническому собеседованию.
 
-
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=linux,git,docker,ansible,kubernetes,argocd,nginx,gitlab,bash&perline=8" />
+  <img src="https://skillicons.dev/icons?i=linux,git,docker,ansible,kubernetes,nginx,gitlab,bash&perline=8" />
+  <br/>
+  <img src="https://img.shields.io/badge/Helm-0F1689?style=for-the-badge&logo=helm&logoColor=white" />
+  <img src="https://img.shields.io/badge/ArgoCD-EF7B4D?style=for-the-badge&logo=argo&logoColor=white" />
 </div>
-
