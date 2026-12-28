@@ -13,7 +13,12 @@ Linux • Docker • Ansible • GitLab CI • Nginx • Kubernetes • Helm •
 - **Nginx** — reverse proxy, SSL/TLS, upstream
 - **Kubernetes & Helm** — оркестрация контейнеров, манифесты, Helm Charts
 - **ArgoCD** — GitOps, автоматическая синхронизация состояния кластера с Git
-- **Golang** - Goroutins, channels 
+- **Golang** - Goroutins, channels
+
+### Проект в стадии разработки
+**[budget-k8sv2](https://github.com/qwnkzx/budget-k8sv2)**
+Стек: Golang, docker, git, PostgreSQL, Kubernetes, Helm
+На данный момент переписываю бекенд на голанг. Дальше добавлю k8s, argocd для авто апдейта
 
 ### Главный проект
 
