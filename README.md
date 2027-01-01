@@ -1,8 +1,8 @@
-# Dmitry | Junior DevOps Engineer
+# Dmitry | Junior Go Developer
 
 Linux • Docker • Ansible • GitLab CI • Nginx • Kubernetes • Helm • ArgoCD
 
-Ищу первую удалённую позицию **Junior / Trainee DevOps Engineer/ Platform Engineer**.
+Ищу первую удалённую позицию **Junior / Trainee GO backend Engineer / Platform Enginee / Cloud Native Developer**.
 
 ### Стек
 
